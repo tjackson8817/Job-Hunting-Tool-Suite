@@ -2,7 +2,7 @@
 <!--
   JobRadar — Job Hunting Tool Suite
   Copyright (c) 2026 Tom Jackson. All rights reserved.
-  See LICENSE for terms of use.
+  See LICENSE (license.html) for terms of use.
 -->
 <html lang="en">
 <head>
@@ -169,6 +169,28 @@
     color:var(--muted);
     line-height:1.6;
   }
+  header p.subtitle{
+    margin:6px auto 18px;
+    font-size:14px;
+    font-weight:600;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    color:#3fd6bf;
+    opacity:1;
+  }
+  header p.subtitle .by{
+    color:#fff;
+    opacity:.75;
+    font-weight:500;
+    letter-spacing:.5px;
+    text-transform:none;
+  }
+  .disclaimer{
+    display:block;
+    margin-top:10px;
+    font-size:12px;
+    opacity:.85;
+  }
   footer{
     text-align:center;
     padding:28px 24px 40px;
@@ -191,7 +213,7 @@
     </svg>
     <h1>JobRadar</h1>
   </div>
-  <p style="font-size:13px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;opacity:.7;margin:0 0 14px 0;">Job Hunting Tool Suite</p>
+  <p class="subtitle">Job Hunting Tool Suite <span class="by">&middot; by Tom Jackson</span></p>
   <p>A set of standalone tools that turn "I'm not sure what's next" into a ranked direction, researched companies, real postings, tailored applications, drafted outreach, grounded interview prep, and an actual negotiation plan — each one works on its own, and together they cover a full job search.</p>
   <div style="margin-top:22px;">
     <a href="Job-Hunting-Tool-Suite.pdf" target="_blank" rel="noopener" style="display:inline-block;background:rgba(255,255,255,0.14);color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:10px 20px;border-radius:7px;border:1px solid rgba(255,255,255,0.35);">Read the Full Guide (PDF) — Getting Started + Job Suite Tools</a>
@@ -321,7 +343,8 @@
 <footer>
   Built for Claude · No install, no account, no server — every tool runs entirely in your browser.
   <br><a href="Job-Hunting-Tool-Suite.pdf" target="_blank" rel="noopener" style="color:var(--blue);">Full Getting Started guide (PDF)</a>
-  <br><span style="display:inline-block;margin-top:8px;">&copy; 2026 Tom Jackson. All rights reserved. Free for personal job-search use; see <a href="LICENSE" target="_blank" rel="noopener" style="color:var(--blue);">LICENSE</a> for terms.</span>
+  <br><span style="display:inline-block;margin-top:8px;">&copy; 2026 Tom Jackson. All rights reserved. Free for personal job-search use; see the <a href="license.html" style="color:var(--blue);">License</a> for terms.</span>
+  <span class="disclaimer">JobRadar Job Hunting Tool Suite is an independent personal project by Tom Jackson. It is not affiliated with, endorsed by, or connected to jobradar.site, XLeap Labs, or any other product or company using the name &ldquo;Job Radar.&rdquo;</span>
 </footer>
 
 </body>
