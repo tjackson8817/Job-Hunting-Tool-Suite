@@ -197,6 +197,17 @@
     font-size:13px;
     color:var(--muted);
   }
+  /* LinkedIn export change notice (Nov 2026) */
+  .li-notice{background:#fff8e6;border:1px solid #f0c75e;border-left:6px solid #e5a100;border-radius:10px;padding:18px 22px;margin:0 0 26px;color:var(--text);line-height:1.55;}
+  .li-notice h3{margin:0 0 2px;font-size:17px;color:var(--navy);}
+  .li-notice .li-date{display:block;font-size:12px;color:#7a6320;margin:0 0 10px;}
+  .li-notice h4{margin:14px 0 4px;font-size:14px;color:var(--navy);}
+  .li-notice p{margin:0 0 8px;font-size:14px;color:var(--text);}
+  .li-notice ol,.li-notice ul{margin:0 0 8px;padding-left:20px;font-size:14px;}
+  .li-notice li{margin:0 0 4px;}
+  .li-notice a{color:var(--blue);font-weight:600;}
+  .li-alert{background:#fff8e6;border-bottom:1px solid #f0c75e;color:var(--text);text-align:center;font-size:14px;padding:10px 16px;}
+  .li-alert a{color:var(--blue);font-weight:600;}
 </style>
 </head>
 <body>
@@ -221,6 +232,24 @@
 </header>
 
 <div class="wrap">
+
+  <!-- LinkedIn export change notice (added Nov 21, 2026). Remove or replace once Section 3 is updated. -->
+  <div class="li-notice" role="note">
+    <h3>&#9888; Heads up: LinkedIn is changing its data export. Download yours now.</h3>
+    <span class="li-date">Posted November 21, 2026</span>
+    <p>LinkedIn has posted a notice on its data download page: <b>starting in December 2026, the Connections file in your data export will no longer include your connections' email addresses, current companies or job titles.</b> An export you've already downloaded keeps all of its data, so request yours before the change takes effect.</p>
+    <h4>How to download it</h4>
+      <ol>
+        <li>On LinkedIn, click <b>Me</b> &rarr; <b>Settings &amp; Privacy</b> &rarr; <b>Data privacy</b> &rarr; <b>Get a copy of your data</b>.</li>
+        <li>Choose the <b>larger data archive</b> that includes connections. That one also includes your messages.</li>
+        <li>Click <b>Request archive</b>. LinkedIn emails you a download link. The connections part usually arrives first, and the rest follows later.</li>
+        <li>Keep both <b>Connections.csv</b> and <b>messages.csv</b>, in a folder with the date in its name (for example <i>LinkedIn_Export_2026-11-21</i>).</li>
+      </ol>
+    <h4>What's affected</h4>
+    <p>Only <b>Section 3: LinkedIn Contact Enrichment</b> in the <a href="https://tjackson8817.github.io/Target-Company-Prompt-Builder/prompt_builder.html#enrichRow" target="_blank" rel="noopener">Target Company Prompt Builder</a>. It matches your target companies against each connection's company and title, so an export made after the change won't show who you know at each company. Every other JobRadar tool is unaffected.</p>
+    <h4>What happens next</h4>
+    <p>Once LinkedIn's change goes live, I'll review the new export and update Section 3 to match. Until then, Section 3 works as it does today.</p>
+  </div>
 
   <div class="grid">
 
