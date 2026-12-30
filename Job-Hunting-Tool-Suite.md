@@ -6,7 +6,7 @@ User Guide
 
 Created By: Tom Jackson
 
-**Last Updated: December 28, 2026**
+**Last Updated: December 30, 2026**
 
 **Live Suite URL (click below):**
 
@@ -25,6 +25,8 @@ Created By: Tom Jackson
 **October 18, 2026:** Career Path Discovery Prompt Builder section updated so the veteran option also produces copy-ready hand-off blocks in Discover mode (and in Target Pivot mode with resume repositioning off): Block 1 has a one-line pivot description for each top-3 path, and Block 2 carries key military-to-civilian translations, crosswalk titles, evidence-backed strengths, and clearance. Interview Prep Guide Builder section updated for its new optional Military / Veteran Background option in all three modes: a “Say This, Not That” table, misconception reframing, telling military stories to a civilian, clearance wording, questions veterans get, and (Recruiter Screen) military pay versus civilian salary. Resume & Cover Letter Tailoring hand-off rows, Quick Reference, and Getting Started updated to match. Also corrected the Interview Prep mode table: CliftonStrengths is Section 7, not 6, in Hiring Manager and General/Other modes.
 
 **December 28, 2026:** Target Company Prompt Builder section updated for v6.1. LinkedIn’s Connections export no longer includes company, job title or email, so LinkedIn Contact Enrichment now asks where company names will come from: an older Connections file, names you add yourself, or both. It also adds a warmth score, dated evidence, and Unplaced Connections and Next Searches tabs. New Government & NAICS Sources card (NAICS lookup, federal contractor pull and free company lists). The tracker is now 34 columns (39 with M&A). Department Contact Finder searches more sources, finds hiring managers, recruiters and peers, and adds a Coverage tab. Quick Reference and Your First Run updated to match.
+
+**December 30, 2026:** Target Company Prompt Builder section updated for v6.2. LinkedIn Contact Enrichment now has three optional sources of company names: your OLD LinkedIn data (downloaded before 12-28-2026), names you add yourself (Manual), and your own contact data. Your current Connections.csv is no longer required.
 
 > **Before You Start — Two Claude Settings**
 >
@@ -124,7 +126,7 @@ Two Claude capabilities cover every requirement across all ten tools — check t
 
 If this is your first time through the suite, here’s the fastest path to a genuinely useful result:
 
-- **Have ready:** your target industry or a few companies you already know, your resume text, and (optionally) your LinkedIn data export for warm-introduction matching later: Connections.csv, plus messages.csv if you want your message history included. Do you have an older Connections file with a Company column? Keep it handy. LinkedIn’s current export no longer says where people work.
+- **Have ready:** your target industry or a few companies you already know, your resume text, and (optionally) your LinkedIn data export for warm-introduction matching later: Connections.csv, plus messages.csv if you want your message history included. Do you have OLD LinkedIn data (downloaded before 12-28-2026), or your own contact list with names and companies? Keep it handy. LinkedIn’s current export no longer includes company names, job titles or email addresses.
 
 - **Not sure what to target yet?** Start with Career Path Discovery Prompt Builder instead — it analyzes your real background and surfaces realistic alternative paths, then points you back to Step 1 once you’ve picked one. Already know the pivot you want (e.g. Marketing → Sales)? Use its Target Pivot mode to test the move and reposition your resume for it. Leaving the military? Turn on its veteran option (works in either mode) to translate your service into civilian terms and get copy-ready hand-off blocks for Resume & Cover Letter Tailoring. Already know your target and just need companies? Skip straight to the next bullet.
 
@@ -299,17 +301,18 @@ This prompt is the wide, shallow pass. It deliberately does not do the deep rese
 
 Section 3 — LinkedIn Contact Enrichment (optional)
 
-Finds who you already know at each target company, scores how warm each relationship is, and tells you who to contact first. LinkedIn’s Connections file lists names, profile links and connection dates, but not where people work, so you tell Claude where the company names will come from. It doesn’t need the Section 1 tracker; run it once you have a shortlist.
+Finds who you already know at each target company, scores how warm each relationship is, and tells you who to contact first. Since 12-28-2026, LinkedIn’s Connections file no longer includes company names, job titles or email addresses. It lists only names, profile links and connection dates, so you choose where the company names will come from. It doesn’t need the Section 1 tracker; run it once you have a shortlist.
 
-| **Field**                                              | **Required?**                       | **Description**                                                                                                                                                                                                                                                                                   |
-|--------------------------------------------------------|-------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Your target companies                                  | Required, 25 or fewer               | One per line. The Company column from your tracker works directly.                                                                                                                                                                                                                                |
-| Role or function you’re targeting                      | Optional                            | Lets Claude flag the contacts closest to the job you want, and which are recruiters.                                                                                                                                                                                                              |
-| Where will company names come from?                    | Tick one or both                    | Always attach your current Connections.csv. If you tick neither box, the page warns you to expect few or no matches.                                                                                                                                                                              |
-| I have an older Connections file with a Company column | Option 1: easiest and most complete | Rename it Connections_old.csv and attach it too. Claude matches the two files by profile link. If it’s the only file you have, attach it by itself.                                                                                                                                               |
-| I’ll add company names myself                          | Option 2: manual                    | Use the LinkedIn search links on the page to see who you know at each company. Then add Company and Position columns to your current file, or type people into the People you found box. Only people at your target companies matter; leave the rest blank. Your entries win over the older file. |
-| Will you attach your messages?                         | Required choice                     | Connections + Messages (default) adds who you’ve talked to and who’s waiting on a reply. Connections only keeps your message history private. Messages rarely show where someone works, so they don’t replace a source of company names.                                                          |
-| Other files you’ll attach                              | Optional                            | Recommendations, endorsements, invitations, your positions and education, job applications, company follows, an address book export, or your own list of who works where. Most come in LinkedIn’s larger data archive (Settings & Privacy → Data privacy → Get a copy of your data).              |
+| **Field**                                               | **Required?**         | **Description**                                                                                                                                                                                                                                                                                       |
+|---------------------------------------------------------|-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Your target companies                                   | Required, 25 or fewer | One per line. The Company column from your tracker works directly.                                                                                                                                                                                                                                    |
+| Role or function you’re targeting                       | Optional              | Lets Claude flag the contacts closest to the job you want, and which are recruiters.                                                                                                                                                                                                                  |
+| Where will company names come from?                     | All optional          | Use any one of the three options below, or combine them. If you have a current Connections.csv, attach it too. If you tick none, the page warns you to expect few or no matches.                                                                                                                      |
+| Use my OLD LinkedIn data (downloaded before 12-28-2026) | Optional              | Rename the Connections file Connections_old.csv and attach it. It works by itself. With a current file, Claude matches the two by profile link.                                                                                                                                                       |
+| Add Company names myself (Manual)                       | Optional              | Use the LinkedIn search links on the page to see who you know at each company. Then add Company and Position columns to your current file, or type people into the People you found box. Only people at your target companies matter; leave the rest blank. Your entries win over every other source. |
+| Upload my own contact data                              | Optional              | Attach a .csv or .xlsx file, such as a spreadsheet, CRM export, or Google or Outlook contacts. It needs each person’s name and company; job title, profile link and a date help. Use it alone or with your OLD LinkedIn data.                                                                         |
+| Will you attach your messages?                          | Required choice       | Connections + Messages (default) adds who you’ve talked to and who’s waiting on a reply. Connections only keeps your message history private. Messages rarely show where someone works, so they don’t replace a source of company names.                                                              |
+| Other files you’ll attach                               | Optional              | Recommendations, endorsements, invitations, your positions and education, job applications, company follows, or the address book you synced to LinkedIn. They all come in LinkedIn’s larger data archive (Settings & Privacy → Data privacy → Get a copy of your data).                               |
 
 **Output:** an Excel workbook. Companies with no match are still listed as “No match found,” so you can see coverage across your whole list.
 
@@ -325,11 +328,11 @@ Finds who you already know at each target company, scores how warm each relation
 
 - **Intro Paths** (if you list 2nd-degree people) — who could introduce you to whom.
 
-- **Unplaced Connections** — your warmest connections whose employer isn’t known. Fill in the ones you care about and attach the tab next time.
+- **Unplaced Connections** — your warmest connections whose employer isn’t known. Fill in the ones you care about, then attach the tab next time under “Upload my own contact data.”
 
 - **Next Searches** — ready-made LinkedIn search links for every target company, thinnest coverage first.
 
-**Worth knowing:** Job details from an older file are only as current as that file. Anything more than 6 months old is marked “Current (verify),” so check the profile before you write. People found only in the older file are flagged “may no longer be a connection” and left off Outreach Msg. The Messages tab copies your private conversations, so keep the workbook personal.
+**Worth knowing:** Job details from your OLD LinkedIn data or your own file are only as current as that file. Anything more than 6 months old is marked “Current (verify),” so check the profile before you write. People found only in your OLD LinkedIn data are flagged “may no longer be a connection” and left off Outreach Msg. The Messages tab copies your private conversations, so keep the workbook personal.
 
 Section 4 — Department Contact Finder (optional)
 
@@ -361,7 +364,7 @@ Worth Knowing
 
 - **The Outreach Msg tab is built for copy and paste.** Select columns A–C with the header row, copy, paste into Outreach Message Builder’s bulk-paste box, and click Parse rows. Don’t add columns, merge cells, or leave a company name blank on a second contact at the same company — each pasted row is read on its own.
 
-- **Your current LinkedIn file has no company names.** On its own it can’t match anyone to a target company. Attach an older Connections file, add names yourself, or both. If you’re not sure which file you have, open it and look for a Company column.
+- **Your current LinkedIn file has no company names.** On its own it can’t match anyone to a target company. Use your OLD LinkedIn data (downloaded before 12-28-2026), add names yourself, or upload your own contact data. If you’re not sure which file you have, open it and look for a Company column.
 
 - **Check “Verify first” and Low-confidence contacts before reaching out.** Department Contact Finder dates its evidence and marks anything older than 12 months “Verify first.” Claude usually can’t open LinkedIn itself, so it relies on what public search shows.
 
